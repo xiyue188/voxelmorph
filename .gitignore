@@ -1,5 +1,6 @@
 
 __pycache__/
+**/__pycache__/
 scratch/*
 
 # Distribution / packaging
@@ -33,6 +34,17 @@ data.tar.gz
 fs_rgb.npy
 **/*.npz
 data/*
+outputs/
+autodl_results/
+.venv/
+*.zip
+*.tar
+*.tar.gz
+*.nii
+*.nii.gz
+*.pt
+*.log
+experiments/oasis2d_results_summary.md
 .claude/*
 CLAUDE.md
 TODOs
