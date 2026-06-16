@@ -1,0 +1,17 @@
+{
+  "data_root": "data",
+  "image_name": "slice_norm.nii.gz",
+  "seg_name": "slice_seg24.nii.gz",
+  "runs_root": "outputs",
+  "run_dirs": [
+    "oasis2d_lam0001",
+    "oasis2d_baseline_lam001",
+    "oasis2d_lam01",
+    "oasis2d_int7_lam001"
+  ],
+  "num_pairs": 30,
+  "image_size": 128,
+  "seed": 53,
+  "include_zero": false,
+  "device": "cuda"
+}
