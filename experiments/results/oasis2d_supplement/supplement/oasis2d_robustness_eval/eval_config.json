@@ -1,0 +1,21 @@
+{
+  "data_root": "data",
+  "runs_root": "outputs",
+  "run_dirs": [
+    "oasis2d_baseline_lam001",
+    "oasis2d_int7_lam001"
+  ],
+  "num_pairs": 20,
+  "perturbations": [
+    "identity",
+    "noise",
+    "gamma_dark",
+    "gamma_bright",
+    "invert",
+    "blur"
+  ],
+  "image_size": 128,
+  "seed": 29,
+  "device": "cuda",
+  "note": "Intensity perturbation simulation, not a real CT-MRI cross-modality benchmark."
+}
