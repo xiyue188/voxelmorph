@@ -1,0 +1,26 @@
+{
+  "device": "cuda",
+  "data_root": "data",
+  "image_name": "slice_norm.nii.gz",
+  "num_images": 414,
+  "image_shape": [
+    1,
+    128,
+    128
+  ],
+  "steps": 1000,
+  "batch_size": 8,
+  "learning_rate": 0.001,
+  "lambda_smooth": 0.001,
+  "integration_steps": 0,
+  "eval_pair": [
+    "data/OASIS_OAS1_0001_MR1/slice_norm.nii.gz",
+    "data/OASIS_OAS1_0002_MR1/slice_norm.nii.gz"
+  ],
+  "mse_before": 0.019881751388311386,
+  "mse_after": 0.00543545838445425,
+  "psnr_before": 17.015453338623047,
+  "psnr_after": 22.64763832092285,
+  "ncc_before": 0.8315325975418091,
+  "ncc_after": 0.9492628574371338
+}
