@@ -304,6 +304,16 @@ Jacobian determinant 不只看 folding rate 这一个点，也可以看分布宽
 
 ![Jacobian distribution summary](experiments/results/oasis2d_supplement/figures/20_jacobian_distribution_summary.png)
 
+### Jacobian Folding 风险视角
+
+Folding rate 可以作为形变场拓扑风险的直接信号：如果只看 NCC/MSE，弱正则模型可能显得更“贴合”图像，但同时产生更高比例的负 Jacobian 区域；如果加入 folding rate 作为横轴，就能看到图像相似度和形变合理性之间的 trade-off。当前结果中 `integration_steps=7` 在保持较高 NCC 的同时 folding rate 接近 0，但这仍是 OASIS 2D slice-level 证据，不能替代完整 3D diffeomorphic validation。
+
+![Jacobian folding trade-off](experiments/results/oasis2d_supplement/figures/07_folding_tradeoff.png)
+
+Jacobian heatmap 则提供空间层面的可视化：红/蓝区域显示局部面积扩张或压缩更明显的位置；当局部 Jacobian 低于 0 时，意味着该区域发生 folding。它适合和 folding rate 一起读：前者看“哪里变形剧烈”，后者看“折叠风险占比有多大”。
+
+![Jacobian heatmap montage](experiments/results/oasis2d_supplement/figures/10_jacobian_montage.png)
+
 ### Dice 结构重叠评估
 
 Dice 依赖 OASIS 2D 标签文件 `slice_seg4.nii.gz` 和 `slice_seg24.nii.gz`，只作为离线结构级评估，不参与无监督训练。
@@ -331,6 +341,7 @@ Dice 依赖 OASIS 2D 标签文件 `slice_seg4.nii.gz` 和 `slice_seg24.nii.gz`�
 - 当前主要结果是 OASIS 2D slice-level evaluation，不等价于完整 3D volume benchmark。
 - 公开表格中的 single-pair 指标用于复现链路检查和消融示例，不应当作为泛化结论。
 - Multi-pair 和 Dice 评估增强了证据，但样本规模、标签粒度和数据域仍有限。
+- 无标签可信评分、动态模型选择和多证据风险控制是后续研究方向；当前 README 只保留方向性描述，不把未验证方案包装成已完成方法。
 - Mamba/SSM、ICE 路由、连续 lambda 控制和传统优化精修目前是后续研究计划，不是已经完成的性能结论。
 - 原始数据、训练权重、完整 AutoDL 备份和临时分析文档不上传到 GitHub。
 

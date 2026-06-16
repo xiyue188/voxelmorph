@@ -57,7 +57,8 @@ experiments/*assets*.py
 experiments/*artifacts*.py
 experiments/*supplement_results*.py
 experiments/*visual_panels*.py
-experiments/results/oasis2d_supplement/figures/0[1-8]_*.png
+experiments/results/oasis2d_supplement/figures/0[1-6]_*.png
+experiments/results/oasis2d_supplement/figures/08_*.png
 experiments/results/oasis2d_supplement/figures/13_*.png
 experiments/results/oasis2d_supplement/figures/14_*.png
 experiments/results/oasis2d_supplement/figures/22_*.png

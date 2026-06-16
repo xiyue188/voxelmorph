@@ -19,6 +19,8 @@ tables/               CSV and Markdown metric tables
 |---|---|
 | `figures/17_multipair_evaluation.png` | 30-pair MSE, NCC, PSNR, folding-rate summary |
 | `figures/18_robustness_perturbation.png` | intensity perturbation robustness summary |
+| `figures/07_folding_tradeoff.png` | NCC-vs-folding trade-off for deformation risk inspection |
+| `figures/10_jacobian_montage.png` | single-pair Jacobian determinant heatmap montage |
 | `figures/20_jacobian_distribution_summary.png` | Jacobian distribution and folding-rate summary |
 | `figures/23_multipair_int7_representative_pairs.png` | representative SVF-int7 registration panels |
 | `figures/24_robustness_identity_invert_visual_comparison.png` | identity vs invert visual comparison |
@@ -42,4 +44,3 @@ tables/               CSV and Markdown metric tables
 - The intensity perturbation experiment is a cross-contrast-like simulation, not a real CT-MRI or PET-MRI multimodal registration experiment.
 - Dice depends on available OASIS 2D segmentation labels and label granularity.
 - Jacobian folding evaluates deformation regularity, but it does not replace anatomical or downstream clinical evaluation.
-
