@@ -1,0 +1,16 @@
+{
+  "data_root": "data",
+  "runs_root": "outputs",
+  "run_dirs": [
+    "oasis2d_lam0001",
+    "oasis2d_baseline_lam001",
+    "oasis2d_lam01",
+    "oasis2d_int7_lam001"
+  ],
+  "checkpoint": "final.pt",
+  "num_pairs": 30,
+  "image_size": 128,
+  "seed": 17,
+  "device": "cuda",
+  "image_name": "slice_norm.nii.gz"
+}
